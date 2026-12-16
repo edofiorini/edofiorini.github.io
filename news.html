@@ -1,0 +1,8 @@
+---
+title: News
+permalink: /news/
+intro: What I've been up to.
+---
+<ul class="news-full">
+  {%- for n in site.data.news %}{% include news-item.html item=n full=true %}{% endfor %}
+</ul>

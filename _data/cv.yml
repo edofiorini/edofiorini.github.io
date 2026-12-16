@@ -36,7 +36,7 @@ education:
     org: University of Verona
     note: 110/110 cum laude · Thesis supervised by Prof. Riccardo Muradore
   - period: 2017 – 2020
-    title: B.Sc. Bioinformatics
+    title: B.Sc. Computer Science
     org: University of Verona
     note: 107/110 · Thesis "Robotics Interface for a BCI System", supervised by Dr. Francesco Setti
 
@@ -50,9 +50,11 @@ teaching:
 
 skills:
   - group: Programming
-    items: [Python, C/C++, MATLAB/Simulink, Java, SQL, JavaScript, Vue.js, LaTeX]
+    items: [Python, C/C++, PyTorch, TensorFlow, MATLAB/Simulink, Java, SQL, JavaScript, Vue.js, LaTeX]
   - group: Robotics
-    items: [ROS, ROS 2, MoveIt, Gazebo, CoppeliaSim, URSim]
+    items: [ROS, ROS 2, MoveIt]
+  - group: Simulation
+    items: [Isaac Sim, Isaac Lab, Gazebo, CoppeliaSim, URSim]
   - group: Robots
     items: [Franka Emika Panda, KUKA iiwa / LWR, UR5 / UR5e, Robotnik RB-Kairos]
   - group: Learning & control
@@ -62,4 +64,4 @@ skills:
 
 languages:
   - Italian (native)
-  - English (fluent, TOEIC B2)
+  - English (fluent, IELTS)

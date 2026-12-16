@@ -1,4 +1,8 @@
 # Newest first. `text` accepts inline Markdown.
+# Optional per item:
+#   image: /images/news/automatica-2022.jpg   (thumbnail on the home page, larger on /news/)
+#   image_alt: "Robot demo at the DLR booth"
+#   details: "A longer paragraph, shown only on the /news/ page."
 - date: Aug 2024
   text: "Paper presented at **IEEE CASE 2024**: [Clothoid-based CAD Model Compensation for Precise Welding](/publications/2024-08-01-clothoid-cad-welding/)"
 - date: May 2024

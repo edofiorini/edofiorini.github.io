@@ -14,6 +14,22 @@ summary: >-
   A learning-by-demonstration workflow for collaborative welding: an operator traces the seam
   with an optically tracked pointer, and the demonstration is compensated against the workpiece
   CAD model with clothoids for precise, smooth robot trajectories.
+# --- Optional extras (uncomment and fill in) ---
+# doi: "10.xxxx/xxxxx"
+# award: "Best Paper Finalist"
+# teaser: /images/publications/clothoid-cad-welding/teaser.jpg     # big image on the paper page (defaults to `image`)
+# teaser_caption: "Overview of the method."
+# youtube: "VIDEO_ID"                                  # embeds a video instead of the teaser image
+# gallery:
+#   - { image: /images/publications/clothoid-cad-welding/fig1.jpg, caption: "Experimental setup." }
+#   - { image: /images/publications/clothoid-cad-welding/fig2.jpg, caption: "Results." }
+# bibtex: |
+#   @inproceedings{fiorini20XX,
+#     title     = {...},
+#     author    = {Fiorini, Edoardo and ...},
+#     booktitle = {...},
+#     year      = {20XX}
+#   }
 ---
 
 This work, originating from my Master's thesis, presents a robust motion planning workflow for robotic welding based on the Learning by Demonstration paradigm. A human operator teaches the robot the desired welding trajectory using a hand-tool pointer tracked by an optical system, which is then compensated against the workpiece CAD model using a clothoid-based approach for improved precision.
