@@ -12,6 +12,10 @@
 - name: LinkedIn
   icon: linkedin
   url: https://www.linkedin.com/in/edoardo-fiorini
+# Uncomment and fill in to add more profiles:
+# - name: ResearchGate
+#   icon: researchgate
+#   url: https://www.researchgate.net/profile/Your-Name
 # - name: ORCID
 #   icon: orcid
 #   url: https://orcid.org/0000-0000-0000-0000

@@ -16,7 +16,7 @@ Personal website of Edoardo Fiorini. A small custom Jekyll site that GitHub Page
 | Publications | one Markdown file per paper in `_publications/` |
 | Colours and fonts | top of `_sass/_site.scss` |
 
-**Photo:** replace `images/profile.png` with a square portrait.
+**Photo:** replace `images/profile.jpg` with a square portrait.
 
 **Projects:** front matter takes `title`, `tagline`, `badge`, `area`, `image`, an optional `video` (mp4), `order`, `featured: true` to show it on the home page, and `links`.
 

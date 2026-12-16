@@ -1,5 +1,6 @@
 ---
 layout: home
+image: /images/profile.jpg  # preview image when the link is shared
 title: Edoardo Fiorini
 tagline: I help robots learn skills interactively from people, combining machine learning with control so that learned behaviour stays safe on real hardware.
 news_limit: 6
