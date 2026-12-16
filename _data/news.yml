@@ -32,7 +32,7 @@
   image_position: "center 35%"
 
 - date: Nov 2024
-  text: "Presented a poster on skill modulation with energy tanks for collaborative tasks at a workshop at **CoRL 2024** in Munich"
+  text: "Presented a poster of our workshop paper [Human-intention-aware skill modulation using energy tanks for collaborative tasks](/publications/2024-11-09-intention-aware-skill-modulation-corl-workshop/) at **CoRL 2024** in Munich"
   image: /images/news/corl-2024-poster.jpg
   image_alt: "Edoardo explaining his poster at CoRL 2024"
   image_position: "center 45%"

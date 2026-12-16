@@ -9,6 +9,7 @@ featured: true
 links:
   - { label: "RA-L 2026 paper", icon: pdf, url: "/publications/2026-02-14-energy-tanks-ral/" }
   - { label: "KhGRL (ICRA-W 2026)", icon: pdf, url: "/publications/2026-06-01-khgrl-icra-workshop/" }
+  - { label: "CoRL-W 2024 paper", icon: pdf, url: "/publications/2024-11-09-intention-aware-skill-modulation-corl-workshop/" }
   - { label: "MOMO (RA-P 2026)", icon: pdf, url: "/publications/2026-08-27-momo-rap/" }
 ---
 
