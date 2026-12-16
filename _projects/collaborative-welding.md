@@ -3,7 +3,7 @@ title: "Collaborative Welding by Demonstration"
 tagline: "Teach a welding seam with a tracked pointer; the robot refines it against the CAD model"
 badge: "CASE 2024"
 area: "Learning by demonstration"
-image: /images/thumbs/welding.svg
+image: /images/publications/clothoid-cad-welding.jpg
 order: 2
 featured: true
 links:

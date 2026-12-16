@@ -1,37 +1,31 @@
 ---
 title: "Clothoid-based CAD Model Compensation for Precise Welding in Manufacturing Processes"
-# Full author list: your own name (author.short_name in _config.yml) is highlighted automatically.
-authors: "E. Fiorini, et al."
-venue: "IEEE International Conference on Automation Science and Engineering (CASE)"
+authors: "E. Fiorini, R. Muradore, F. Visentin"
+venue: "IEEE 20th International Conference on Automation Science and Engineering (CASE), Bari"
 venue_short: "CASE 2024"
-date: 2024-08-01
-image: /images/thumbs/welding.svg
+date: 2024-08-28
+image: /images/publications/clothoid-cad-welding.jpg
+teaser_caption: "Experimental setup: a collaborative robot arm with a welding-like tool, the workpiece, and a hand-held pointer tracked by an eight-camera OptiTrack system."
 selected: true
+doi: "10.1109/CASE59546.2024.10711784"
 links:
   - { label: PDF, icon: pdf, url: "https://iris.univr.it/bitstream/11562/1166127/1/Clothoid-based_CAD_Model_Compensation_for_Precise_Welding_in_Manufacturing_Processes.pdf" }
   - { label: Project, icon: link, url: "/projects/collaborative-welding/" }
 summary: >-
-  A learning-by-demonstration workflow for collaborative welding: an operator traces the seam
-  with an optically tracked pointer, and the demonstration is compensated against the workpiece
-  CAD model with clothoids for precise, smooth robot trajectories.
-# --- Optional extras (uncomment and fill in) ---
-# doi: "10.xxxx/xxxxx"
-# award: "Best Paper Finalist"
-# teaser: /images/publications/clothoid-cad-welding/teaser.jpg     # big image on the paper page (defaults to `image`)
-# teaser_caption: "Overview of the method."
-# youtube: "VIDEO_ID"                                  # embeds a video instead of the teaser image
-# gallery:
-#   - { image: /images/publications/clothoid-cad-welding/fig1.jpg, caption: "Experimental setup." }
-#   - { image: /images/publications/clothoid-cad-welding/fig2.jpg, caption: "Results." }
-# bibtex: |
-#   @inproceedings{fiorini20XX,
-#     title     = {...},
-#     author    = {Fiorini, Edoardo and ...},
-#     booktitle = {...},
-#     year      = {20XX}
-#   }
+  Welding paths are extracted from the workpiece CAD model as clothoid primitives and mapped onto
+  the real part with a few points taught by an optically tracked pointer: about 1 mm average
+  error and 75% less teaching time.
+bibtex: |
+  @inproceedings{fiorini2024clothoid,
+    title     = {Clothoid-based {CAD} Model Compensation for Precise Welding in Manufacturing Processes},
+    author    = {Fiorini, Edoardo and Muradore, Riccardo and Visentin, Francesco},
+    booktitle = {2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)},
+    address   = {Bari, Italy},
+    year      = {2024},
+    doi       = {10.1109/CASE59546.2024.10711784}
+  }
 ---
 
-This work, originating from my Master's thesis, presents a robust motion planning workflow for robotic welding based on the Learning by Demonstration paradigm. A human operator teaches the robot the desired welding trajectory using a hand-tool pointer tracked by an optical system, which is then compensated against the workpiece CAD model using a clothoid-based approach for improved precision.
+In an industry production line, a crucial task has always been welding, which requires millimeter precision to meet the high-quality standards of the products. In recent years, collaborative robots (cobots) have been integrated into robotic welding cells to guarantee production quality. A human operator can program cobots to follow any desired welding trajectory by moving the manipulator around the workpiece. However, this approach can be physically demanding and lead to poor accuracy. It is also time-consuming since it has to be repeated for each workpiece.
 
-The experimental collaborative welding cell integrates a Franka Emika Panda robotic manipulator with an OptiTrack motion capture system, with the full software stack developed in C++ and ROS.
+This paper presents a novel motion planning approach for welding robots that combines welding workpiece CAD data with optical-tracked learning-by-demonstration. With the proposed approach, it is possible to automatically extract the motion primitives from the CAD model and map them into the workpiece by identifying a set of waypoints using a pointer and a motion capture system. As a result, the process becomes less time-consuming and more straightforward for the operator. We validated the approach in a laboratory setting, achieving an average error of 1 mm in the positioning and a time reduction of 75%.

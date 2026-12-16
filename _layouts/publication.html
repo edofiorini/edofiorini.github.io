@@ -7,7 +7,7 @@ layout: default
     <p class="eyebrow">{{ page.venue_short }}{% if page.award %} · 🏆 {{ page.award }}{% endif %}</p>
     <h1 class="page-title">{{ page.title }}</h1>
     <p class="pub__authors">{% include authors.html authors=page.authors %}</p>
-    <p class="pub__venue">{{ page.venue }}, {{ page.date | date: '%Y' }}</p>
+    <p class="pub__venue">{{ page.venue }}, {{ page.date | date: '%Y' }}{% if page.note %} · {{ page.note }}{% endif %}</p>
     {%- if page.links.size > 0 or page.doi %}
     <p class="chips">
       {%- for l in page.links %}<a class="chip" href="{{ l.url | relative_url }}">{% include icon.html name=l.icon px=15 %}{{ l.label }}</a>{% endfor -%}

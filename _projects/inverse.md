@@ -3,10 +3,13 @@ title: "INVERSE"
 tagline: "Robots that learn to invert a task by reasoning about how they executed it"
 badge: "EU project · ongoing"
 area: "Interactive learning"
-image: /images/thumbs/inverse.svg
+image: /images/publications/energy-tanks-ral-2026.jpg
 order: 1
 featured: true
-links: []  # add e.g. { label: Project website, icon: link, url: "https://..." }
+links:
+  - { label: "RA-L 2026 paper", icon: pdf, url: "/publications/2026-02-14-energy-tanks-ral/" }
+  - { label: "KhGRL (ICRA-W 2026)", icon: pdf, url: "/publications/2026-06-01-khgrl-icra-workshop/" }
+  - { label: "MOMO (RA-P 2026)", icon: pdf, url: "/publications/2026-08-27-momo-rap/" }
 ---
 
 **INVERSE** (*INteractive robots that intuitiVely lEarn to inVErt tasks by ReaSoning about their Execution*) is an EU project on robots that can learn a skill from a person and then work out how to perform its inverse, such as disassembling what they learned to assemble.

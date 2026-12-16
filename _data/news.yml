@@ -6,22 +6,26 @@
 #   details: "A longer paragraph, shown only on the /news/ page."
 
 - date: Oct 2026
-  text: "Presented our **IEEE RA-L** paper *Interactive Learning via Physical Human Feedback using Uncertainty-Aware Energy Tanks* at **IROS 2026** in Pittsburgh"
+  text: "Presented our **IEEE RA-L** paper [Interactive Learning via Physical Human Feedback using Uncertainty-Aware Energy Tanks](/publications/2026-02-14-energy-tanks-ral/) at **IROS 2026** in Pittsburgh"
   image: /images/news/iros-2026.jpg
   image_alt: "Edoardo presenting at the IROS 2026 podium next to the title slide"
   image_position: "center 40%"
 
+- date: Aug 2026
+  text: "[MOMO](/publications/2026-08-27-momo-rap/), our framework for physical, verbal and graphical skill adaptation, was accepted in **IEEE Robotics and Automation Practice (RA-P)**"
+
 - date: Jun 2026
-  text: "Presented **KhGRL** (Kernelized human-Guided Reinforcement Learning) at the ICRA 2026 workshop *Reinforcement Learning in the Era of Imitation Learning* in Vienna"
+  text: "Presented [KhGRL: Kernelized human-Guided Reinforcement Learning](/publications/2026-06-01-khgrl-icra-workshop/) at the **ICRA 2026** workshop *Reinforcement Learning in the Era of Imitation Learning* (RL4IL) in Vienna"
   details: "KhGRL extends KGRL with human feedback, so that a person can guide the robot during exploration and speed up reinforcement learning that starts from demonstrations."
   image: /images/news/icra-2026-workshop.jpg
   image_alt: "Edoardo on stage at ICRA 2026 in front of a slide on combining imitation and reinforcement learning"
 
 - date: Feb 2026
-  text: "Our paper on interactive incremental learning was accepted in **IEEE Robotics and Automation Letters (RA-L)**"
+  text: "Our paper [Interactive Learning via Physical Human Feedback using Uncertainty-Aware Energy Tanks](/publications/2026-02-14-energy-tanks-ral/) was accepted in **IEEE Robotics and Automation Letters (RA-L)**"
+  details: "With Markus Knauer, Thomas Eiband, Maged Iskandar and João Silvério. The robot tells deliberate human pushes apart from task contacts, applies corrections only to the relevant degrees of freedom, and uses the uncertainty of the demonstrations to decide how much time the user has to intervene. Validated on a 7-DoF torque-controlled robot inserting a bearing ring."
 
 - date: Jun 2025
-  text: "Live demo of **MOMO** at **Automatica 2025** in Munich"
+  text: "Live demo of [MOMO](/publications/2026-08-27-momo-rap/) at **Automatica 2025** in Munich"
   details: "MOMO is our modular framework for robot skills: you teach a skill by demonstration, then adapt it graphically, physically or through natural language with an LLM, and deploy the updated version straight away, without retraining from scratch. Shown on DLR's SARA robot."
   image: /images/news/automatica-2025-momo.jpg
   image_alt: "DLR's SARA robot arm at the Automatica 2025 booth"
@@ -34,7 +38,7 @@
   image_position: "center 45%"
 
 - date: Aug 2024
-  text: "Paper presented at **IEEE CASE 2024**: [Clothoid-based CAD Model Compensation for Precise Welding](/publications/2024-08-01-clothoid-cad-welding/)"
+  text: "Our paper [Clothoid-based CAD Model Compensation for Precise Welding](/publications/2024-08-01-clothoid-cad-welding/), from my Master's thesis, appeared at **IEEE CASE 2024** in Bari"
 
 - date: Apr 2024
   text: "Joined the **Interactive Skill Learning** group at the **DLR Institute of Robotics and Mechatronics** as a Research Scientist, working on robot learning with human priors"
