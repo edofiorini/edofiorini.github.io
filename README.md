@@ -33,3 +33,13 @@ bundle exec jekyll serve
 ```
 
 Then open http://localhost:4000.
+
+## Rebuild the CV PDF
+
+`files/Edoardo_Fiorini_CV.pdf` is generated from `cv/print.html`, which uses the same data as the website (`_config.yml`, `_data/cv.yml`, `_data/social.yml`, `_publications/`). After changing any of those, run:
+
+```bash
+scripts/build-cv-pdf.sh
+```
+
+It needs the Ruby gems above plus Node with Playwright (`npm i -D playwright && npx playwright install chromium`). The print version is also visible at `/cv/print/` on the local server.
