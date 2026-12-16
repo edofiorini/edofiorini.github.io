@@ -35,6 +35,13 @@ permalink: /cv/
   {%- for p in pubs %}{% include publication.html pub=p %}{% endfor %}
 </div>
 
+<h2>Talks &amp; demonstrations</h2>
+<ol class="timeline">
+  {%- for e in cv.talks %}
+  <li><p class="timeline__period">{{ e.period }}</p><h3>{{ e.title }}</h3><p class="muted">{{ e.note }}</p></li>
+  {%- endfor %}
+</ol>
+
 <h2>Teaching</h2>
 <ol class="timeline">
   {%- for e in cv.teaching %}

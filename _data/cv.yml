@@ -40,6 +40,29 @@ education:
     org: University of Verona
     note: 107/110 · Thesis "Robotics Interface for a BCI System", supervised by Dr. Francesco Setti
 
+talks:
+  - period: Oct 2026
+    title: Talk at IROS 2026, Pittsburgh
+    note: Interactive Learning via Physical Human Feedback using Uncertainty-Aware Energy Tanks (RA-L)
+  - period: Jun 2026
+    title: Talk at the ICRA 2026 workshop RL4IL, Vienna
+    note: "KhGRL: Kernelized human-Guided Reinforcement Learning"
+  - period: Jun 2025
+    title: Live demo at Automatica 2025, Munich
+    note: MOMO, physical, verbal and graphical robot skill adaptation on DLR's SARA robot
+  - period: Nov 2024
+    title: Poster at a CoRL 2024 workshop, Munich
+    note: Human-intention-aware skill modulation using energy tanks
+  - period: Feb 2024
+    title: Exhibit at an agriculture fair, Verona
+    note: Autonomous rover for precision agriculture with its multi-sensor platform
+  - period: Oct 2023
+    title: Remote demo at the ICE Lab, Verona
+    note: Strawberry picking with the rover, teleoperated from Salerno through a remote GUI
+  - period: Jun 2022
+    title: Live demo at Automatica 2022, Munich
+    note: DLR Factory of the Future flexible production network
+
 teaching:
   - period: 2021 – 2023
     title: Teaching Assistant, Programming I (C)
