@@ -1,0 +1,9 @@
+---
+title: Projects
+permalink: /projects/
+intro: Research projects I have worked on, from interactive skill learning at DLR to field and industrial robotics.
+---
+{%- assign projects = site.projects | sort: "order" %}
+<ul class="cards cards--wide">
+  {%- for p in projects %}{% include project-card.html project=p %}{% endfor %}
+</ul>

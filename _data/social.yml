@@ -1,0 +1,21 @@
+# Profile links shown under your name and in the footer.
+# `icon` must be one of the names handled in _includes/icon.html.
+- name: Email
+  icon: mail
+  url: mailto:edoardo.fiorini01@gmail.com
+- name: Google Scholar
+  icon: scholar
+  url: https://scholar.google.com/citations?user=fI3PDXYAAAAJ
+- name: ORCID
+  icon: orcid
+  url: https://orcid.org/0009-0006-2210-4507
+- name: GitHub
+  icon: github
+  url: https://github.com/edofiorini
+- name: LinkedIn
+  icon: linkedin
+  url: https://www.linkedin.com/in/edoardo-fiorini
+# Uncomment and fill in to add more profiles:
+# - name: ResearchGate
+#   icon: researchgate
+#   url: https://www.researchgate.net/profile/Your-Name

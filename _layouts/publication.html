@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<article class="container page">
+  <p class="crumb"><a href="{{ '/publications/' | relative_url }}">← All publications</a></p>
+  <header class="page-header">
+    <p class="eyebrow">{{ page.venue_short }}</p>
+    <h1 class="page-title">{{ page.title }}</h1>
+    <p class="pub__authors">{% include authors.html authors=page.authors %}</p>
+    <p class="pub__venue">{{ page.venue }}, {{ page.date | date: '%Y' }}</p>
+    {%- if page.links.size > 0 %}
+    <p class="chips">{% for l in page.links %}<a class="chip" href="{{ l.url | relative_url }}">{% include icon.html name=l.icon px=15 %}{{ l.label }}</a>{% endfor %}</p>
+    {%- endif %}
+  </header>
+  {%- if page.image %}<img class="hero-media" src="{{ page.image | relative_url }}" alt="">{% endif %}
+  <div class="prose">
+    <h2>Abstract</h2>
+{{ content }}
+    {%- if page.bibtex %}
+    <h2>Citation</h2>
+    <pre><code>{{ page.bibtex | strip }}</code></pre>
+    {%- endif %}
+  </div>
+</article>

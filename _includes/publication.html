@@ -1,0 +1,18 @@
+{%- assign p = include.pub -%}
+<article class="pub">
+  <a class="pub__thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {%- if p.image -%}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
+    <span class="badge">{{ p.venue_short }}</span>
+  </a>
+  <div class="pub__body">
+    <h3 class="pub__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    <p class="pub__authors">{% include authors.html authors=p.authors %}</p>
+    <p class="pub__venue">{{ p.venue }}, {{ p.date | date: '%Y' }}</p>
+    {%- if include.summary and p.summary %}<p class="pub__summary">{{ p.summary }}</p>{% endif %}
+    {%- if p.links.size > 0 %}
+    <p class="chips">
+      {%- for l in p.links %}<a class="chip" href="{{ l.url | relative_url }}">{% include icon.html name=l.icon px=15 %}{{ l.label }}</a>{% endfor -%}
+    </p>
+    {%- endif %}
+  </div>
+</article>

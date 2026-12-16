@@ -1,0 +1,11 @@
+# Newest first. `text` accepts inline Markdown.
+- date: Aug 2024
+  text: "Paper presented at **IEEE CASE 2024**: [Clothoid-based CAD Model Compensation for Precise Welding](/publications/2024-08-01-clothoid-cad-welding/)"
+- date: May 2024
+  text: "Joined the **Interactive Skill Learning** group at the **DLR Institute of Robotics and Mechatronics** as a Research Scientist"
+- date: May 2023
+  text: "Started as Robotics Researcher at the **ALTAIR Robotics Lab**, working on an [autonomous rover for precision agriculture](/projects/agri-rover/)"
+- date: Aug 2022
+  text: "**IndRAD**, a benchmark for anomaly detection on industrial robots, presented at the **ICPR 2022 Workshops**"
+- date: Jun 2022
+  text: "Live demo of a flexible production network with DLR's Factory of the Future team at **Automatica 2022**"

@@ -1,0 +1,4 @@
+{%- comment -%} Highlights site.author.short_name inside an author string. {%- endcomment -%}
+{%- assign me = site.author.short_name -%}
+{%- assign me_html = '<span class="me">' | append: me | append: '</span>' -%}
+{{ include.authors | replace: me, me_html }}
