@@ -1,0 +1,21 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+    <nav class="site-nav" aria-label="Main">
+      <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="site-menu">
+        {% include icon.html name="menu" px=22 %}<span class="visually-hidden">Menu</span>
+      </button>
+      <ul id="site-menu" class="site-menu">
+        {%- for item in site.data.navigation %}
+        {%- assign active = false -%}
+        {%- unless item.url contains '#' -%}{%- if page.url contains item.url -%}{%- assign active = true -%}{%- endif -%}{%- endunless %}
+        <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <button type="button" class="icon-btn theme-toggle" aria-pressed="false" title="Toggle dark mode">
+      {% include icon.html name="moon" %}{% include icon.html name="sun" %}<span class="visually-hidden">Dark mode</span>
+    </button>
+  </div>
+</header>

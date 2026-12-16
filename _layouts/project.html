@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="container page">
+  <p class="crumb"><a href="{{ '/projects/' | relative_url }}">← All projects</a></p>
+  <header class="page-header">
+    {%- if page.area %}<p class="eyebrow">{{ page.area }}{% if page.badge %} · {{ page.badge }}{% endif %}</p>{% endif %}
+    <h1 class="page-title">{{ page.title }}</h1>
+    <p class="lead">{{ page.tagline }}</p>
+    {%- if page.links.size > 0 %}
+    <p class="chips">{% for l in page.links %}<a class="chip" href="{{ l.url | relative_url }}">{% include icon.html name=l.icon px=15 %}{{ l.label }}</a>{% endfor %}</p>
+    {%- endif %}
+  </header>
+  {%- if page.video %}
+  <video class="hero-media" src="{{ page.video | relative_url }}" controls playsinline {% if page.image %}poster="{{ page.image | relative_url }}"{% endif %}></video>
+  {%- elsif page.image %}
+  <img class="hero-media" src="{{ page.image | relative_url }}" alt="">
+  {%- endif %}
+  <div class="prose">
+{{ content }}
+  </div>
+</article>

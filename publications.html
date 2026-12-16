@@ -1,0 +1,14 @@
+---
+title: Publications
+permalink: /publications/
+intro: My papers, newest first.
+---
+{%- assign me = site.author -%}
+<p class="muted">Also on <a href="{{ site.data.social | where: 'icon', 'scholar' | map: 'url' | first }}">Google Scholar</a>.</p>
+{%- assign by_year = site.publications | sort: "date" | reverse | group_by_exp: "p", "p.date | date: '%Y'" %}
+{%- for y in by_year %}
+<h2 class="year">{{ y.name }}</h2>
+<div class="pubs">
+  {%- for p in y.items %}{% include publication.html pub=p summary=true %}{% endfor %}
+</div>
+{%- endfor %}

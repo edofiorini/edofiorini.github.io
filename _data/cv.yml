@@ -1,0 +1,65 @@
+experience:
+  - period: May 2024 – Present
+    title: Research Scientist, Interactive Skill Learning (ISL) group
+    org: DLR – German Aerospace Center, Institute of Robotics and Mechatronics
+    place: Oberpfaffenhofen, Germany
+    points:
+      - Injecting human priors into learning models for interactive learning of robotic skills, at the intersection of machine learning and control
+      - Detecting physical human-robot interaction and providing corrective feedback with uncertainty-aware energy tanks
+      - Interfaces for trajectory segmentation and task-relevant prior specification
+      - Reinforcement learning from imitation learning with human-in-the-loop feedback; diffusion policies and VLA models for continuous skill adaptation
+      - EU project INVERSE, with use cases from Kone Cranes and Centro Ricerche Fiat (CRF); live demos at Automatica
+  - period: May 2023 – May 2024
+    title: Robotics Researcher
+    org: ALTAIR Robotics Lab, University of Verona
+    place: Verona, Italy
+    points:
+      - Autonomous rover with a UR5 manipulator for precision agriculture (weed removal, fruit picking)
+      - Navigation with ROS 2, SLAM, Nav2 and GPS; perception with RealSense, ZED, YOLOv6 and a custom multispectral camera
+      - Validation in CoppeliaSim, Gazebo and real field tests
+  - period: Aug 2022 – Feb 2023
+    title: Master's thesis
+    org: ALTAIR Robotics Lab, University of Verona
+    place: Verona, Italy
+    points:
+      - Learning-by-demonstration motion planning for a collaborative welding cell (Franka Emika Panda + OptiTrack), C++ and ROS; published at CASE 2024
+  - period: Apr 2022 – Jun 2022
+    title: Research intern, Factory of the Future team
+    org: DLR – German Aerospace Center, Institute of Robotics and Mechatronics
+    place: Oberpfaffenhofen, Germany
+    points:
+      - Motion planning for a KUKA LWR on a linear axis for box handling and motor insertion, demonstrated live at Automatica
+
+education:
+  - period: 2020 – 2022
+    title: M.Sc. Computer Engineering for Robotics and Smart Industry
+    org: University of Verona
+    note: 110/110 cum laude · Thesis supervised by Prof. Riccardo Muradore
+  - period: 2017 – 2020
+    title: B.Sc. Bioinformatics
+    org: University of Verona
+    note: 107/110 · Thesis "Robotics Interface for a BCI System", supervised by Dr. Francesco Setti
+
+teaching:
+  - period: 2021 – 2023
+    title: Teaching Assistant, Programming I (C)
+    org: B.Sc. Computer Science, University of Verona
+  - period: 2021 – 2022
+    title: Teaching Assistant, Programming Languages and Tools with Laboratory (C)
+    org: B.Sc. Human Centered Medical System Engineering, University of Verona
+
+skills:
+  - group: Programming
+    items: [Python, C/C++, MATLAB/Simulink, Java, SQL, JavaScript, Vue.js, LaTeX]
+  - group: Robotics
+    items: [ROS, ROS 2, MoveIt, Gazebo, CoppeliaSim, URSim]
+  - group: Robots
+    items: [Franka Emika Panda, KUKA iiwa / LWR, UR5 / UR5e, Robotnik RB-Kairos]
+  - group: Learning & control
+    items: [Imitation learning, Reinforcement learning, Diffusion policies, VLA models, Motion planning, SLAM, Anomaly detection]
+  - group: Sensing
+    items: [RealSense, ZED, OptiTrack, LiDAR, GPS, Gocator 3D scanning]
+
+languages:
+  - Italian (native)
+  - English (fluent, TOEIC B2)

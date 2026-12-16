@@ -1,0 +1,53 @@
+---
+title: Curriculum Vitae
+permalink: /cv/
+---
+{%- assign cv = site.data.cv -%}
+<p><a class="btn" href="{{ site.author.cv | relative_url }}">{% include icon.html name="download" px=16 %} Download full CV (PDF)</a></p>
+
+<h2>Experience</h2>
+<ol class="timeline">
+  {%- for e in cv.experience %}
+  <li>
+    <p class="timeline__period">{{ e.period }}</p>
+    <h3>{{ e.title }}</h3>
+    <p class="muted">{{ e.org }}{% if e.place %} · {{ e.place }}{% endif %}</p>
+    {%- if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>
+
+<h2>Education</h2>
+<ol class="timeline">
+  {%- for e in cv.education %}
+  <li>
+    <p class="timeline__period">{{ e.period }}</p>
+    <h3>{{ e.title }}</h3>
+    <p class="muted">{{ e.org }}</p>
+    {%- if e.note %}<p>{{ e.note }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>
+
+<h2>Publications</h2>
+<div class="pubs pubs--compact">
+  {%- assign pubs = site.publications | sort: "date" | reverse %}
+  {%- for p in pubs %}{% include publication.html pub=p %}{% endfor %}
+</div>
+
+<h2>Teaching</h2>
+<ol class="timeline">
+  {%- for e in cv.teaching %}
+  <li><p class="timeline__period">{{ e.period }}</p><h3>{{ e.title }}</h3><p class="muted">{{ e.org }}</p></li>
+  {%- endfor %}
+</ol>
+
+<h2>Skills</h2>
+<dl class="skills">
+  {%- for s in cv.skills %}
+  <dt>{{ s.group }}</dt>
+  <dd><ul class="tags tags--small">{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul></dd>
+  {%- endfor %}
+  <dt>Languages</dt>
+  <dd>{{ cv.languages | join: " · " }}</dd>
+</dl>
