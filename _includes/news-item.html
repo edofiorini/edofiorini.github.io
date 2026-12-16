@@ -10,5 +10,5 @@
     {{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
     {%- endif %}
   </div>
-  {%- if n.image %}<img class="news__img" src="{{ n.image | relative_url }}" alt="{{ n.image_alt | default: '' }}" loading="lazy">{% endif %}
+  {%- if n.image %}<img class="news__img" src="{{ n.image | relative_url }}" alt="{{ n.image_alt | default: '' }}"{% if n.image_position %} style="object-position: {{ n.image_position }}"{% endif %} loading="lazy">{% endif %}
 </li>

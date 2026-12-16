@@ -1,5 +1,5 @@
 experience:
-  - period: May 2024 – Present
+  - period: Apr 2024 – Present
     title: Research Scientist, Interactive Skill Learning (ISL) group
     org: DLR – German Aerospace Center, Institute of Robotics and Mechatronics
     place: Oberpfaffenhofen, Germany
@@ -9,8 +9,8 @@ experience:
       - Interfaces for trajectory segmentation and task-relevant prior specification
       - Reinforcement learning from imitation learning with human-in-the-loop feedback; diffusion policies and VLA models for continuous skill adaptation
       - EU project INVERSE, with use cases from Kone Cranes and Centro Ricerche Fiat (CRF); live demos at Automatica
-  - period: May 2023 – May 2024
-    title: Robotics Researcher
+  - period: Apr 2023 – Mar 2024
+    title: Research Assistant
     org: ALTAIR Robotics Lab, University of Verona
     place: Verona, Italy
     points:
@@ -23,19 +23,19 @@ experience:
     place: Verona, Italy
     points:
       - Learning-by-demonstration motion planning for a collaborative welding cell (Franka Emika Panda + OptiTrack), C++ and ROS; published at CASE 2024
-  - period: Apr 2022 – Jun 2022
-    title: Research intern, Factory of the Future team
+  - period: Mar 2022 – Jul 2022
+    title: Working student, Factory of the Future team
     org: DLR – German Aerospace Center, Institute of Robotics and Mechatronics
     place: Oberpfaffenhofen, Germany
     points:
       - Motion planning for a KUKA LWR on a linear axis for box handling and motor insertion, demonstrated live at Automatica
 
 education:
-  - period: 2020 – 2022
+  - period: Oct 2020 – Mar 2023
     title: M.Sc. Computer Engineering for Robotics and Smart Industry
     org: University of Verona
     note: 110/110 cum laude · Thesis supervised by Prof. Riccardo Muradore
-  - period: 2017 – 2020
+  - period: 2017 – Jul 2020
     title: B.Sc. Computer Science
     org: University of Verona
     note: 107/110 · Thesis "Robotics Interface for a BCI System", supervised by Dr. Francesco Setti

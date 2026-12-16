@@ -20,6 +20,6 @@ My research injects **human priors into learning models** so that robots can acq
 
 I contribute to the EU project **INVERSE**, on robots that learn to invert a task by reasoning about its execution, and I have demonstrated this work live at fairs such as Automatica.
 
-Before DLR I was a Robotics Researcher at the ALTAIR Robotics Lab in Verona, working on precision-agriculture robots and collaborative welding. I hold an M.Sc. in Computer Engineering for Robotics and Smart Industry (110/110 cum laude) and a B.Sc. in Computer Science from the University of Verona.
+Before DLR I was a Research Assistant at the ALTAIR Robotics Lab in Verona, working on precision-agriculture robots and collaborative welding. I hold an M.Sc. in Computer Engineering for Robotics and Smart Industry (110/110 cum laude) and a B.Sc. in Computer Science from the University of Verona.
 
 Outside the lab you'll find me at music festivals, hiking in the mountains, or behind a camera. Feel free to [reach out](mailto:edoardo.fiorini01@gmail.com) about robotics, human-robot collaboration or interactive learning.

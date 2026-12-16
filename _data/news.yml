@@ -1,15 +1,82 @@
 # Newest first. `text` accepts inline Markdown.
 # Optional per item:
-#   image: /images/news/automatica-2022.jpg   (thumbnail on the home page, larger on /news/)
-#   image_alt: "Robot demo at the DLR booth"
+#   image: /images/news/photo.jpg     (thumbnail on the home page, larger on /news/)
+#   image_alt: "What the photo shows"
+#   image_position: "center 30%"       (which part of the photo stays visible when cropped)
 #   details: "A longer paragraph, shown only on the /news/ page."
+
+- date: Oct 2026
+  text: "Presented our **IEEE RA-L** paper *Interactive Learning via Physical Human Feedback using Uncertainty-Aware Energy Tanks* at **IROS 2026** in Pittsburgh"
+  image: /images/news/iros-2026.jpg
+  image_alt: "Edoardo presenting at the IROS 2026 podium next to the title slide"
+  image_position: "center 40%"
+
+- date: Jun 2026
+  text: "Presented **KhGRL** (Kernelized human-Guided Reinforcement Learning) at the ICRA 2026 workshop *Reinforcement Learning in the Era of Imitation Learning* in Vienna"
+  details: "KhGRL extends KGRL with human feedback, so that a person can guide the robot during exploration and speed up reinforcement learning that starts from demonstrations."
+  image: /images/news/icra-2026-workshop.jpg
+  image_alt: "Edoardo on stage at ICRA 2026 in front of a slide on combining imitation and reinforcement learning"
+
+- date: Feb 2026
+  text: "Our paper on interactive incremental learning was accepted in **IEEE Robotics and Automation Letters (RA-L)**"
+
+- date: Jun 2025
+  text: "Live demo of **MOMO** at **Automatica 2025** in Munich"
+  details: "MOMO is our modular framework for robot skills: you teach a skill by demonstration, then adapt it graphically, physically or through natural language with an LLM, and deploy the updated version straight away, without retraining from scratch. Shown on DLR's SARA robot."
+  image: /images/news/automatica-2025-momo.jpg
+  image_alt: "DLR's SARA robot arm at the Automatica 2025 booth"
+  image_position: "center 35%"
+
+- date: Nov 2024
+  text: "Presented a poster on skill modulation with energy tanks for collaborative tasks at a workshop at **CoRL 2024** in Munich"
+  image: /images/news/corl-2024-poster.jpg
+  image_alt: "Edoardo explaining his poster at CoRL 2024"
+  image_position: "center 45%"
+
 - date: Aug 2024
   text: "Paper presented at **IEEE CASE 2024**: [Clothoid-based CAD Model Compensation for Precise Welding](/publications/2024-08-01-clothoid-cad-welding/)"
-- date: May 2024
-  text: "Joined the **Interactive Skill Learning** group at the **DLR Institute of Robotics and Mechatronics** as a Research Scientist"
-- date: May 2023
-  text: "Started as Robotics Researcher at the **ALTAIR Robotics Lab**, working on an [autonomous rover for precision agriculture](/projects/agri-rover/)"
+
+- date: Apr 2024
+  text: "Joined the **Interactive Skill Learning** group at the **DLR Institute of Robotics and Mechatronics** as a Research Scientist, working on robot learning with human priors"
+
+- date: Feb 2024
+  text: "Showed our [agricultural rover](/projects/agri-rover/) at an agriculture fair in Verona"
+  details: "On the University of Verona stand we presented the autonomous rover with its UR manipulator and multi-sensor platform: stereo cameras, a custom multispectral camera, LiDAR and GPS for navigation and crop monitoring."
+  image: /images/news/agriculture-fair-verona-2024.jpg
+  image_alt: "The agricultural rover with its robot arm on the University of Verona stand"
+  image_position: "center 70%"
+
+- date: Oct 2023
+  text: "Remote strawberry-picking demo at the **ICE Lab** in Verona, teleoperated from Salerno"
+  details: "The rover was driven and its arm controlled through a remote GUI from Salerno, hundreds of kilometres away, to navigate and pick strawberries in Verona."
+  image: /images/news/ice-lab-teleoperation-2023.jpg
+  image_alt: "The rover with its robot arm in front of strawberry plants"
+  image_position: "center 50%"
+
+- date: Apr 2023
+  text: "Started as a Research Assistant at the **ALTAIR Robotics Lab**, University of Verona, working on an [autonomous rover for precision agriculture](/projects/agri-rover/)"
+
+- date: Mar 2023
+  text: "Graduated with an **M.Sc. in Computer Engineering for Robotics and Smart Industry** (110/110 cum laude) from the University of Verona"
+
+- date: Aug 2022
+  text: "Started my Master's thesis at the **ALTAIR Robotics Lab** on [collaborative welding by demonstration](/projects/collaborative-welding/)"
+
 - date: Aug 2022
   text: "**IndRAD**, a benchmark for anomaly detection on industrial robots, presented at the **ICPR 2022 Workshops**"
+
 - date: Jun 2022
-  text: "Live demo of a flexible production network with DLR's Factory of the Future team at **Automatica 2022**"
+  text: "Showed the Factory of the Future demonstrator at **Automatica 2022** in Munich"
+  details: "Part of my working-student period with DLR's Factory of the Future team: a flexible production network with a KUKA LWR on a linear axis, for which I developed motion planning for skills such as box handling and motor insertion."
+  image: /images/news/automatica-2022-fof.jpg
+  image_alt: "A blue robot arm at the DLR Factory of the Future booth"
+  image_position: "center 55%"
+
+- date: Mar 2022
+  text: "Started as a working student at the **DLR Institute of Robotics and Mechatronics** in Oberpfaffenhofen, in the Factory of the Future team"
+
+- date: Oct 2020
+  text: "Started the **M.Sc. in Computer Engineering for Robotics and Smart Industry** at the University of Verona"
+
+- date: Jul 2020
+  text: "Graduated with a **B.Sc. in Computer Science** from the University of Verona"

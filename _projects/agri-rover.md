@@ -18,4 +18,4 @@ An autonomous rover for precision agriculture, designed for field tasks includin
 * Front-end visualization tools in JavaScript and Vue.js.
 * Validated in simulation (CoppeliaSim, Gazebo) and in real field navigation tests.
 
-Carried out as Robotics Researcher at the ALTAIR Robotics Lab, University of Verona.
+Carried out as Research Assistant at the ALTAIR Robotics Lab, University of Verona.
