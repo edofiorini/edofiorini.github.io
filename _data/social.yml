@@ -6,6 +6,9 @@
 - name: Google Scholar
   icon: scholar
   url: https://scholar.google.com/citations?user=fI3PDXYAAAAJ
+- name: ORCID
+  icon: orcid
+  url: https://orcid.org/0009-0006-2210-4507
 - name: GitHub
   icon: github
   url: https://github.com/edofiorini
@@ -16,6 +19,3 @@
 # - name: ResearchGate
 #   icon: researchgate
 #   url: https://www.researchgate.net/profile/Your-Name
-# - name: ORCID
-#   icon: orcid
-#   url: https://orcid.org/0000-0000-0000-0000
