@@ -7,7 +7,7 @@ layout: default
     <img class="hero__avatar" src="{{ a.avatar | relative_url }}" alt="Portrait of {{ a.name }}" width="360" height="360">
     <div class="hero__text">
       <p class="eyebrow">{{ a.role }}</p>
-      <h1 class="hero__name">{{ a.name }}</h1>
+      <h1 class="hero__name">{{ a.name }}{% if a.degree %}<span class="hero__degree">, {{ a.degree }}</span>{% endif %}</h1>
       <p class="hero__tagline">{{ page.tagline }}</p>
       <p class="hero__meta">
         <a href="{{ a.affiliation_url }}">{{ a.affiliation }}</a><br>
@@ -53,11 +53,12 @@ layout: default
 
 <section class="container section split">
   <div>
-    <h2 class="section-title">News</h2>
+    <div class="section-head">
+      <h2 class="section-title">News</h2>
+      <a class="more" href="{{ '/news/' | relative_url }}">All news {% include icon.html name="arrow" px=16 %}</a>
+    </div>
     <ul class="news">
-      {%- for n in site.data.news limit: page.news_limit %}
-      <li><span class="news__date">{{ n.date }}</span><span class="news__text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
-      {%- endfor %}
+      {%- for n in site.data.news limit: page.news_limit %}{% include news-item.html item=n %}{% endfor %}
     </ul>
   </div>
   <div>

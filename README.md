@@ -9,7 +9,7 @@ Personal website of Edoardo Fiorini. A small custom Jekyll site that GitHub Page
 | Name, role, affiliation, email, CV link, photo | `_config.yml` (`author:`) |
 | Short bio, tagline, research interests | `index.md` |
 | Social / profile icons | `_data/social.yml` |
-| News items | `_data/news.yml` (newest first) |
+| News items (with optional image and details) | `_data/news.yml` (newest first) |
 | Experience, education, teaching, skills | `_data/cv.yml` |
 | Top navigation | `_data/navigation.yml` |
 | Projects | one Markdown file per project in `_projects/` |
@@ -20,7 +20,7 @@ Personal website of Edoardo Fiorini. A small custom Jekyll site that GitHub Page
 
 **Projects:** front matter takes `title`, `tagline`, `badge`, `area`, `image`, an optional `video` (mp4), `order`, `featured: true` to show it on the home page, and `links`.
 
-**Publications:** front matter takes `title`, `authors` (your `author.short_name` is highlighted automatically), `venue`, `venue_short`, `date`, `image`, `selected: true` to show it on the home page, `summary`, optional `bibtex`, and `links` (`icon` can be `pdf`, `code`, `video`, `link`).
+**Publications:** front matter takes `title`, `authors` (your `author.short_name` is highlighted automatically), `venue`, `venue_short`, `date`, `image`, `selected: true` to show it on the home page, `summary`, and `links`. Optional extras: `doi`, `award`, `teaser` + `teaser_caption`, `youtube`, a `gallery` of figures and `bibtex` (see the commented template in each paper file) (`icon` can be `pdf`, `code`, `video`, `link`).
 
 Images go in `images/` (16:9 works best for projects, 16:10 for papers). The SVGs in `images/thumbs/` are placeholders.
 

@@ -1,0 +1,14 @@
+{%- comment -%} One news entry. include.full renders the larger version for /news/. {%- endcomment -%}
+{%- assign n = include.item -%}
+<li{% if n.image %} class="has-img"{% endif %}>
+  <span class="news__date">{{ n.date }}</span>
+  <div class="news__text">
+    {%- if include.full %}
+    {{ n.text | markdownify }}
+    {%- if n.details %}<div class="news__details">{{ n.details | markdownify }}</div>{% endif %}
+    {%- else %}
+    {{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    {%- endif %}
+  </div>
+  {%- if n.image %}<img class="news__img" src="{{ n.image | relative_url }}" alt="{{ n.image_alt | default: '' }}"{% if n.image_position %} style="object-position: {{ n.image_position }}"{% endif %} loading="lazy">{% endif %}
+</li>
