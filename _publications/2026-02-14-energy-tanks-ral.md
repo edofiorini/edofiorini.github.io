@@ -8,11 +8,14 @@ date: 2026-02-14
 image: /images/publications/energy-tanks-ral-2026.jpg
 teaser_caption: "A person corrects the learned bearing-ring insertion by touch: the robot detects the deliberate contact, updates only the affected degrees of freedom, and completes the task."
 selected: true
-youtube: "YamVgwf0_Xg"
+videos:
+  - { id: "YamVgwf0_Xg" }
+  - { id: "hDXEjI_y3Nw" }
 doi: "10.1109/LRA.2026.3671561"
 links:
   - { label: PDF, icon: pdf, url: "https://elib.dlr.de/223251/1/main_copyright.pdf" }
-  - { label: Video, icon: video, url: "https://www.youtube.com/watch?v=YamVgwf0_Xg" }
+  - { label: Video 1, icon: video, url: "https://www.youtube.com/watch?v=YamVgwf0_Xg" }
+  - { label: Video 2, icon: video, url: "https://www.youtube.com/watch?v=hDXEjI_y3Nw" }
   - { label: Project, icon: link, url: "/projects/inverse/" }
 summary: >-
   Physically correcting learned robot skills: energy tanks tell deliberate human pushes apart
