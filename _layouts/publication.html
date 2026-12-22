@@ -17,15 +17,19 @@ layout: default
   </header>
 
   {%- assign teaser = page.teaser | default: page.image %}
-  {%- if page.youtube %}
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="Video: {{ page.title | escape }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" loading="lazy"></iframe></div>
-  {%- elsif teaser %}
+  {%- if teaser %}
   <figure class="figure"><img src="{{ teaser | relative_url }}" alt="{{ page.teaser_caption | default: '' | escape }}">{% if page.teaser_caption %}<figcaption>{{ page.teaser_caption }}</figcaption>{% endif %}</figure>
   {%- endif %}
 
   <div class="prose pub-detail">
     <h2>Abstract</h2>
 {{ content }}
+
+    {%- if page.youtube %}
+    <h2>Video</h2>
+    {%- if page.video_caption %}<p>{{ page.video_caption }}</p>{% endif %}
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="Video: {{ page.title | escape }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    {%- endif %}
 
     {%- if page.gallery.size > 0 %}
     <h2>Figures</h2>
