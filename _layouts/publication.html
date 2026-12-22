@@ -25,10 +25,15 @@ layout: default
     <h2>Abstract</h2>
 {{ content }}
 
-    {%- if page.youtube %}
-    <h2>Video</h2>
-    {%- if page.video_caption %}<p>{{ page.video_caption }}</p>{% endif %}
-    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="Video: {{ page.title | escape }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    {%- assign videos = page.videos %}
+    {%- if page.youtube %}{% assign videos = "" | split: "" | push: page.youtube %}{% endif %}
+    {%- if videos.size > 0 %}
+    <h2>{% if videos.size > 1 %}Videos{% else %}Video{% endif %}</h2>
+    {%- for v in videos %}
+    {%- assign vid = v.id | default: v %}
+    {%- if v.caption %}<p>{{ v.caption }}</p>{% elsif page.video_caption and forloop.first %}<p>{{ page.video_caption }}</p>{% endif %}
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="Video {{ forloop.index }}: {{ page.title | escape }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    {%- endfor %}
     {%- endif %}
 
     {%- if page.gallery.size > 0 %}
